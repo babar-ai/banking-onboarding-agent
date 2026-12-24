@@ -31,8 +31,10 @@ outputs/
 eval_results/
 *.log
 
-# Local docs
+# Local docs (private spec files; docs/*.md is still tracked)
 project documentation/
+docs/*.pdf
+docs/*.docx
 
 # Editor / OS
 .vscode/
